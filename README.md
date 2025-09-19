@@ -59,12 +59,6 @@ From running the above the following will be created.
 
 The application is currently running [here](http://clust-applb-c1p26laf80l1-69580312.us-east-1.elb.amazonaws.com/) is a link to the load balancer.
 
-AWS Stacks:
-
-![CloudFormation stacks](./img/01-cfStacks.png)
-![CloudFormation network stack outputs](./img/02-networkOutputs.png)
-![CloudFormation cluster stack info](./img/03-clusterStackInfo.png)
-![CloudFormation cluster stack outputs](./img/04-clusterOutputs.png)
 
 Jenkins build when the lint fails:
 ![Jenkins lint failing](./img/05-jenkinsBuildFail.png)
